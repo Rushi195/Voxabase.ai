@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="psky" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="50%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+    <linearGradient id="tw" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#94A3B8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#psky)"/>
+  <circle cx="930" cy="180" r="190" fill="#FDE68A" opacity="0.22"/>
+  <!-- Twin architectural landmark towers -->
+  <rect x="260" y="120" width="230" height="490" rx="8" fill="url(#tw)"/>
+  <rect x="540" y="75" width="270" height="535" rx="8" fill="#E2E8F0"/>
+  <rect x="850" y="210" width="170" height="400" rx="8" fill="#CBD5E1"/>
+  <!-- Glass facade bands -->
+  <g fill="#1E40AF" opacity="0.78">
+    <rect x="285" y="155" width="180" height="22" rx="3"/><rect x="285" y="195" width="180" height="22" rx="3"/>
+    <rect x="285" y="235" width="180" height="22" rx="3"/><rect x="285" y="275" width="180" height="22" rx="3"/>
+    <rect x="285" y="315" width="180" height="22" rx="3"/><rect x="285" y="355" width="180" height="22" rx="3"/>
+    <rect x="285" y="395" width="180" height="22" rx="3"/><rect x="285" y="435" width="180" height="22" rx="3"/>
+    <rect x="570" y="110" width="210" height="24" rx="3"/><rect x="570" y="154" width="210" height="24" rx="3"/>
+    <rect x="570" y="198" width="210" height="24" rx="3"/><rect x="570" y="242" width="210" height="24" rx="3"/>
+    <rect x="570" y="286" width="210" height="24" rx="3"/><rect x="570" y="330" width="210" height="24" rx="3"/>
+    <rect x="570" y="374" width="210" height="24" rx="3"/><rect x="570" y="418" width="210" height="24" rx="3"/>
+  </g>
+  <!-- Landscaped podium & water feature -->
+  <rect x="120" y="575" width="960" height="175" rx="20" fill="#065F46"/>
+  <rect x="180" y="610" width="840" height="140" rx="16" fill="#0F172A"/>
+  <rect x="340" y="645" width="460" height="44" rx="22" fill="#38BDF8" opacity="0.82"/>
+</svg>

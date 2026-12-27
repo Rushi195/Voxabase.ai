@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="win" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#93C5FD"/>
+      <stop offset="50%" stop-color="#DBEAFE"/>
+      <stop offset="100%" stop-color="#FEF3C7"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="#F8FAFC"/>
+  <!-- Panoramic terrace window -->
+  <rect x="180" y="70" width="840" height="410" rx="6" fill="url(#win)"/>
+  <!-- City skyline silhouettes outside -->
+  <rect x="230" y="250" width="85" height="230" fill="#64748B" opacity="0.35"/>
+  <rect x="340" y="190" width="110" height="290" fill="#475569" opacity="0.32"/>
+  <rect x="490" y="230" width="95" height="250" fill="#64748B" opacity="0.28"/>
+  <rect x="640" y="170" width="120" height="310" fill="#475569" opacity="0.3"/>
+  <rect x="790" y="240" width="100" height="240" fill="#64748B" opacity="0.32"/>
+  <line x1="460" y1="70" x2="460" y2="480" stroke="#1E293B" stroke-width="8"/>
+  <line x1="740" y1="70" x2="740" y2="480" stroke="#1E293B" stroke-width="8"/>
+  <!-- Warm marble floor -->
+  <polygon points="0,480 1200,480 1200,750 0,750" fill="url(#floor)"/>
+  <!-- Contemporary sectional sofa & coffee table -->
+  <rect x="240" y="465" width="520" height="105" rx="18" fill="#334155"/>
+  <rect x="260" y="435" width="480" height="60" rx="14" fill="#475569"/>
+  <rect x="280" y="450" width="56" height="44" rx="10" fill="#F59E0B" opacity="0.85"/>
+  <rect x="660" y="450" width="56" height="44" rx="10" fill="#3B82F6" opacity="0.85"/>
+  <rect x="380" y="590" width="260" height="44" rx="10" fill="#1E293B"/>
+  <rect x="395" y="576" width="230" height="16" rx="4" fill="#F8FAFC"/>
+  <!-- Designer pendant lights -->
+  <line x1="510" y1="0" x2="510" y2="120" stroke="#0F172A" stroke-width="3"/>
+  <ellipse cx="510" cy="130" rx="42" ry="14" fill="#FBBF24"/>
+  <line x1="650" y1="0" x2="650" y2="145" stroke="#0F172A" stroke-width="3"/>
+  <ellipse cx="650" cy="155" rx="34" ry="12" fill="#FDE68A"/>
+</svg>
